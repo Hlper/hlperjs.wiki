@@ -1,4 +1,15 @@
 <h1><b>WelCome to Hlper.js</b></h1>
 
-<p>An JQuery styled JavaScript Library With more features but with less size (<b>about 34.7Kb</b>)</p><br/>
-<a href="#"  onclick="alert('Hello World')">Jackub</a>
+<p>An JQuery styled JavaScript Library With more features in less size (<b>about 34.7Kb</b>)<br/>
+
+If u are a jQuery devloper,It is more easy to learn, Supports ajax get,ajax post,Dom Manupulation, Browser Detection,Plateform Detection,Device Detection,Form validater,Templating System With Power of <a href="#">Google Closure Library</a>
+ 
+</p>
+<p>But we are going to use <b><i>_</i></b> instead of <b>$</b>
+</p>
+<div>Ex.<br/>
+`<h1>Hello World</h1>`
+<br/>
+`_("h1").html("<b>This is a Car</b>")`
+</div>
+`<h1>This is car</h1>`
