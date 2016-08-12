@@ -7,9 +7,9 @@ If u are a jQuery devloper,It is more easy to learn, Supports ajax get,ajax post
 </p>
 <p>But we are going to use <b><i>_</i></b> instead of <b>$</b>
 </p>
-<div>Ex.<br/>
-`<h1>Hello World</h1>`
-<br/>
-`_("h1").html("<b>This is a Car</b>")`
-</div>
-`<h1>This is car</h1>`
+<div>Ex.<br/></div>
+`<h1>This is car</h1>`<br/>
+<b>JS</b><br/>
+`_("h1").html("This is a Car")`<br/>
+<b>Outputs</b>
+`<h1>This is a Car</h1>`
